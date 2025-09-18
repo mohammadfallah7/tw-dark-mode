@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-primary-light: #2c7ef8;
+        --color-primary-hover-light: #075cd9;
+        --color-primary-dark: #3a86f8;
+        --color-primary-hover-dark: #6ba4fa;
+        --color-light: #ffffff;
+        --color-dark: #040810;
+        --color-dark-foreground: #e6e9ef;
+        --color-light-foreground: #191c1e;
+      }
+
+      @custom-variant dark (&:where(.dark, .dark *));
+    </style>
+  </head>
+  <body
+    class="flex items-center justify-center h-screen text-light-foreground dark:text-dark-foreground bg-light dark:bg-dark px-5 dark:bg-slate-950"
+  >
+    <div
+      class="p-5 rounded-lg flex flex-col gap-2 items-start dark:bg-slate-800 bg-slate-200 max-w-lg"
+    >
+      <h1 class="font-bold text-2xl md:text-3xl lg:text-4xl">
+        Tailwind dark mode tutorial
+      </h1>
+      <p class="text-sm">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore
+        reprehenderit tempora, quia ducimus magnam omnis, aspernatur ex aliquid
+        repellat numquam qui nihil quod nesciunt corporis nemo veniam sequi
+        earum maxime?
+      </p>
+      <div class="flex gap-5">
+        <button
+          id="toggle-mode"
+          class="bg-primary-light dark:bg-primary-dark dark:hover:bg-primary-hover-dark cursor-pointer text-white px-3 py-1 rounded-md hover:bg-primary-hover-light transition-colors duration-300"
+        >
+          Toggle theme
+        </button>
+        <button
+          id="light-mode"
+          class="bg-primary-light dark:bg-primary-dark dark:hover:bg-primary-hover-dark cursor-pointer text-white px-3 py-1 rounded-md hover:bg-primary-hover-light transition-colors duration-300"
+        >
+          Light
+        </button>
+        <button
+          id="dark-mode"
+          class="bg-primary-light dark:bg-primary-dark dark:hover:bg-primary-hover-dark cursor-pointer text-white px-3 py-1 rounded-md hover:bg-primary-hover-light transition-colors duration-300"
+        >
+          Dark
+        </button>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
